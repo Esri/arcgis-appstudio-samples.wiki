@@ -32,3 +32,28 @@ var  baseMapUrl = "http://server.arcgisonline.com/ArcGIS/rest/services/World_Str
      layer.name = baseMapLayer.id;
      .....
 ```
+
+## Add a Feature Service to a Map
+
+Can be done in two ways. 
+1. Using ArcGISFeatureLayer : Light weight, supports generalization, no editing
+```
+        ArcGISFeatureLayer {
+            url: "http://services.arcgis.com/ue9rwulIoeLEI9bj/arcgis/rest/services/Tectonic_Plate_Boundaries/FeatureServer/0"
+            maxAllowableOffset: map.resolution
+        }
+```
+
+2. Using FeatureLayer + GeodatabaseFeatureServiceLayer: More code, more options, no generalization, can be used for editing.
+```
+ FeatureLayer {
+    id: featureLayer
+    featureTable: GeodatabaseFeatureTable {
+        id: gdbTable
+        geodatabase: gdb.valid ? gdb : null
+        featureServiceLayerName: "Damage to Commercial Buildings"
+    }
+ }
+```
+
+Note: If you add these layers to map, the layer will get initialized automatically else call layer.initialize() explicitly.
