@@ -8,6 +8,9 @@
             isOnline = AppFramework.network.isOnline
         }
     }
+
+//----- OR ------
+property bool isOnline: AppFramework.network.isOnline
 ```
 
 ## Enable network proxy via code
@@ -18,10 +21,6 @@ Component.onCompleted: {
         AppFramework.network.proxy.type = NetworkProxy.HttpProxy;
         IdentityManager.ignoreSslErrors = true;
     }
-
-//----- OR ------
-property bool isOnline: AppFramework.network.isOnline
-
 ```
 
 ## Create ArcGIS Runtime objects via javaScript (example: ArcGISTiledMapServiceLayer)
