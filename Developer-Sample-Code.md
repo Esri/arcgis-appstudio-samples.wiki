@@ -64,7 +64,7 @@ var featureServiceTable = ArcGISRuntime.createObject("GeodatabaseFeatureServiceT
     featureServiceTable.url = "http://services.arcgis.com/ue9rwulIoeLEI9bj/arcgis/rest/services/Tectonic_Plate_Boundaries/FeatureServer/0";
 
 var featureLayer = ArcGISRuntime.createObject("FeatureLayer");
-
+featureLayer.featureTable = featureServiceTable.valid ? featureServiceTable : null;
 
 featureLayer.statusChanged.connect(function(){
                 console.log("layer status is: ", featureLayer.name, featureLayer.status);
