@@ -1,8 +1,12 @@
 # Find resources that teach you how to use AppStudio/QML/JS to build incredible apps!
 
-### Handy code bytes and patterns:
-* Useful common code snippets 
-* Using JavaScript to create objects
+### Cookbook:
+* [AppFramework Usage]()
+* [Using JavaScript to create and use ArcGIS Runtime objects]()
+
+### Handy samples:
+* [AppStudio + WebSockets](Using-Websockets-with-ArcGIS-Streaming-layer)
+* [AppStudio + WebView]()
 
 ### Other Dev Resources:
 * http://qmlbook.github.io/
