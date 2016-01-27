@@ -12,6 +12,6 @@
 * [AppStudio + WebView](Using-WebView-in-AppStudio-Apps)
 
 ### Other Dev Resources:
-* http://qmlbook.github.io/
-* http://doc.qt.io/qt-5/qtquick-qmlmodule.html
+* [Learn QML](http://qmlbook.github.io/)
+* [Qt Quick QML Types](http://doc.qt.io/qt-5/qtquick-qmlmodule.html)
 * http://code.qt.io/cgit/
