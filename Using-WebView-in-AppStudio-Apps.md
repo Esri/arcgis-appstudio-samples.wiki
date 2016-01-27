@@ -26,17 +26,16 @@ import QtWebView 1.1
  ``` 
 
 4. Add a busy indicator
-
-```
+ ```
 BusyIndicator {
     running: browser.loading
     z:111
     anchors.centerIn: browser
 }
-```
+ ```
 
 5. Events
-```
+ ```
 onTitleChanged: {
     console.log("Title changed: ", title);
 }
@@ -49,10 +48,10 @@ onLoadProgressChanged: {
 onLoadingChanged: {
     //do or check something here
 }
-```
+ ```
 
 6. Add function to change URL
-```
+ ```
 function refresh() {
     browser.stop();
     browser.reload();
@@ -62,4 +61,4 @@ function changeURL(url) {
     browser.stop();
     browser.url = url;
 }
-```
+ ```
