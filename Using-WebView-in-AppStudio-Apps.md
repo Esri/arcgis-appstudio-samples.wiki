@@ -3,19 +3,17 @@
 import QtWebView 1.1
  ```
 2. Basic Implementation
-
-```
+ ```
  WebView {
     id: browser
     width: parent.width //800
     height: parent.height //500
     url: "http://www.esri.com"
 }
-```
+ ```
 
 3. Add a page loading progress bar
-
-```
+ ```
   Rectangle {
         width: parent.width * browser.loadProgress/100
         height: 2* AppFramework.displayScaleFactor
@@ -25,7 +23,7 @@ import QtWebView 1.1
         anchors.left: parent.left
         visible: browser.visible && browser.loadProgress < 100
     }
-``` 
+ ``` 
 
 4. Add a busy indicator
 
