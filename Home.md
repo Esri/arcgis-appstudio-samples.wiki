@@ -1,4 +1,7 @@
-# Find resources that teach you how to use AppStudio/QML/JS to build incredible apps!
+### Collection of resources that teach you how to use AppStudio/QML/JS to build incredible apps!
+
+***
+
 
 ### Cookbook:
 * [AppFramework Usage](AppFramework-Usage)
@@ -10,4 +13,5 @@
 
 ### Other Dev Resources:
 * http://qmlbook.github.io/
+* http://doc.qt.io/qt-5/qtquick-qmlmodule.html
 * http://code.qt.io/cgit/
