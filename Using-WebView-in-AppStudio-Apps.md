@@ -1,9 +1,7 @@
 1. Imports
-
 ```
 import QtWebView 1.1
 ```
-
 2. Basic Implementation
 
 ```
