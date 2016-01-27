@@ -6,7 +6,7 @@
 
 ### Handy samples:
 * [AppStudio + WebSockets](Using-Websockets-with-ArcGIS-Streaming-layer)
-* [AppStudio + WebView]()
+* [AppStudio + WebView](Using-WebView-in-AppStudio-Apps)
 
 ### Other Dev Resources:
 * http://qmlbook.github.io/
