@@ -1,4 +1,4 @@
-### Adding offline TPK (tile package or basemap)  to your app
+### Adding offline TPK (tile package)  to your app
 
  You will need to create a TPK file using ArcMap. This can have any number of layers and levels as you desire. Please be mindful of the size.
 
@@ -27,6 +27,7 @@ ArcGISLocalTiledLayer {
  ```
 //coming soon
  ```
+
 ### Adding offline geodatabase to your app
 
   You will need to export .geodatabase file from ArcMap. This .geodatabase file can contain one or more layers and you can set scale dependency and labelling options before exporting.
