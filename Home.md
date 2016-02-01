@@ -6,6 +6,7 @@
 ### Cookbook:
 * [AppFramework Usage](AppFramework-Usage)
 * [Using JavaScript to create and use ArcGIS Runtime objects](Using-JavaScript-to-create-and-work-with-ArcGISRuntime-objects)
+* [Adding offline content to your apps](Working-with-Offline-content)
 
 ### Handy samples:
 * [AppStudio + WebSockets](Using-Websockets-with-ArcGIS-Streaming-layer)
