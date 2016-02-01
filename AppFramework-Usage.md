@@ -3,7 +3,7 @@
 ```
  property bool isOnline: true
   Connections {
-        target: AppFramework.network.isOnline
+        target: AppFramework.network
         onIsOnlineChanged: {
             isOnline = AppFramework.network.isOnline
         }
