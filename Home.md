@@ -17,3 +17,4 @@
 * [Learn QML](http://qmlbook.github.io/)
 * [Qt Quick QML Types](http://doc.qt.io/qt-5/qtquick-qmlmodule.html)
 * http://code.qt.io/cgit/
+* http://doc.qt.io/qt-5/qtexamplesandtutorials.html
