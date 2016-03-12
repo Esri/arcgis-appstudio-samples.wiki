@@ -6,20 +6,21 @@
 
   _Note that if you would like to include TPK with your app you cannot use local relative path here since on devices like iOS and Android the apps have access to only virtual file system. So we will have to copy the TPK internally once the app opens._
  ```
+    property string runtimePath: AppFramework.userHomeFolder.filePath("ArcGIS/AppStudio/Runtime")
     property string dataPath: runtimePath + "/Data"
-    property string inputTPK: "MelbourneZoo.tpk"
-    property string outputTPK: dataPath + "/" + inputTPK
 
-   //we are storing the TPK in the app inside of a folder "Data"
-   function copyLocalData() {
+   //generic function to copy file(data) into a folder
+   function copyLocalData(filename) {
+        //your local bundled data location. In this case its a folder called "Data" in your app.
         var resourceFolder = AppFramework.fileFolder(app.folder.folder("Data").path);
         AppFramework.userHomeFolder.makePath(dataPath);
-        resourceFolder.copyFile(inputTPK, outputTPK);
-        return outputTPK
+        var outputLocation = dataPath + "/" + filename
+        resourceFolder.copyFile(filename, outputLocation);
+        return outputLocation;
     }
 
 ArcGISLocalTiledLayer {
-  path: copyLocalData()
+  path: copyLocalData("myawesome.tpk")
 }
  ```
 
@@ -32,18 +33,18 @@ ArcGISLocalTiledLayer {
 
   You will need to export .geodatabase file from ArcMap. This .geodatabase file can contain one or more layers and you can set scale dependency and labelling options before exporting.
 
-1. Create a Geodatabase object
+1. Create a Geodatabase object and provide the local .geodatabasefile. In this sample file is saved in a folder called "Data" and uses the same function as above to copy local data in the device.
  ```
 Geodatabase {
         id: gdb
-        path: "./esricvextract.geodatabase"
+        path: copyLocalData("buildings.geodatabase")
     }
  ```
 
 2. Create a feature layer and add it to map if needed else just initialize.
  ```
     FeatureLayer {
-        id: footPrint
+        id: layer1
         featureTable: GeodatabaseFeatureTable {
             geodatabase: gdb.valid ? gdb : null
             //featureServiceLayerName: "BuildingInteriorSpace"
@@ -55,8 +56,9 @@ Geodatabase {
 
         onStatusChanged: {
             if(status == Enums.LayerStatusInitialized) {
-                console.log("Layer initialized!!")
-                console.log(JSON.stringify(footPrint.extent.json));
+                console.log("Geodatabase Layer initialized!!");
+                //you can zoom map to the layer extent here if needed
+                console.log(JSON.stringify(layer1.extent.json));
             }
         }
     }
