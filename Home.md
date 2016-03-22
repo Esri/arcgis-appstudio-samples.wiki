@@ -20,5 +20,5 @@
 * http://doc.qt.io/qt-5/qtexamplesandtutorials.html
 
 ### Video:
-* [QT Studios on Youtube] https://www.youtube.com/user/QtStudios
-* [AppStudio on Youtube] https://www.youtube.com/channel/UCaDpuQi3gcd5YD9KW-_jsQg/playlists
+* [QT Studios on Youtube] (https://www.youtube.com/user/QtStudios)
+* [AppStudio on Youtube] (https://www.youtube.com/channel/UCaDpuQi3gcd5YD9KW-_jsQg/playlists)
