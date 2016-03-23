@@ -18,6 +18,8 @@
 * [Qt Quick QML Types](http://doc.qt.io/qt-5/qtquick-qmlmodule.html)
 * http://code.qt.io/cgit/
 * http://doc.qt.io/qt-5/qtexamplesandtutorials.html
+* http://wiki.qt.io/Category:HowTo
+* [QML Control Styles]http://doc.qt.io/qt-5/qtquick-controls-styles-qmlmodule.html
 
 ### Video:
 * [QT Studios on Youtube] (https://www.youtube.com/user/QtStudios)
