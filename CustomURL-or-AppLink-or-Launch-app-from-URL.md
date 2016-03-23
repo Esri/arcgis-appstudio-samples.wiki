@@ -14,7 +14,7 @@ ibooks://ansnbad67adadadad
 com-company-quakes://
 ```
 
-1. How to setup custom url scheme for your app with appstudio: This will help other apps to communicate with your app and pass appropriate data along i
+How to setup custom url scheme for your app with appstudio: This will help other apps to communicate with your app and pass appropriate data along i
 
 In your appinfo.json it will create an entry:
 ```
