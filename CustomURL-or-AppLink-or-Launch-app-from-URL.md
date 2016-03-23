@@ -14,9 +14,11 @@ ibooks://ansnbad67adadadad
 com-company-quakes://
 ```
 
-How to setup custom url scheme for your app with appstudio: This will help other apps to communicate with your app and pass appropriate data along i
+How to setup custom url scheme for your app with appstudio: This will help other apps to communicate with your app and pass appropriate data along.
 
-In your appinfo.json it will create an entry:
+1. In App Settings, specify the custom url scheme:
+
+2. In your appinfo.json it will create an entry:
 ```
 "urlScheme": "com-company-quakes"
 ```
