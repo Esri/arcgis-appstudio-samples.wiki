@@ -1,4 +1,7 @@
-
+All the examples below needs this import
+```
+import ArcGIS.AppFramework 1.0
+```
 ## Check if device is offline
 ```
  property bool isOnline: true
