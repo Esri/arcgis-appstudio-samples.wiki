@@ -22,7 +22,7 @@ Component.onCompleted: {
         IdentityManager.ignoreSslErrors = true;
     }
 ```
-### Read from local file
+## Read from local file (example: JSON file)
 ```
  FileFolder {
         id: appFolder
