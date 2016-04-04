@@ -22,5 +22,28 @@ Component.onCompleted: {
         IdentityManager.ignoreSslErrors = true;
     }
 ```
+### Read from local file
+```
+ FileFolder {
+        id: appFolder
+        path: app.folder.path
 
+        //read file immediately or you can access this from other events
+        Component.onCompleted: {
+            console.log("file folder ready: ", folderName);
+            var res = readJsonFile("appinfo.json");
+            console.log(JSON.stringify(res));
+        }
+    }
+
+//alt: Read file when Button is clicked
+Button {
+ text: "Read File"
+ onClicked: {
+   var res = appFolder.readJsonFile("appinfo.json");
+   //test the results
+   console.log(JSON.stringify(res));
+ }
+}
+```
 
