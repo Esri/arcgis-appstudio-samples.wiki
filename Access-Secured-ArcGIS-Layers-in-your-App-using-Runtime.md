@@ -46,6 +46,8 @@ GeodatabaseFeatureServiceTable {
             //credentials: UserCredentials { username: “abcdef”; password:”12345678”}							
 }
 
+ ```
+ ```
 //ArcGIS Dynamic Service (Map Service) layer
 ArcGISDynamicMapServiceLayer {
             id: layer1
