@@ -5,8 +5,8 @@ If you would like to add a secured ArcGIS layer (Feature Service or Map Service 
 //You could harcode the credentials in code, read it from properties file or ask user
 UserCredentials {
         id: userCredentials
-        userName: "abcdef"
-        password: "12345678"
+        userName: "user1"
+        password: "pass.word1"
    }
  ```
 
@@ -45,5 +45,19 @@ GeodatabaseFeatureServiceTable {
             credentials: userCredentials
             //credentials: UserCredentials { username: “abcdef”; password:”12345678”}							
 }
+
+//ArcGIS Dynamic Service (Map Service) layer
+ArcGISDynamicMapServiceLayer {
+            id: layer1
+            url: "http://serverapps10.esri.com/ArcGIS/rest/services/MontgomeryEdit/MapServer"
+            credentials: userCreds
+            onStatusChanged: {
+                console.log(status, statusString)
+
+                if(status === Enums.LayerStatusInitialized) {
+                    map.zoomTo(layer1.fullExtent.project(map.spatialReference))
+                }
+            }
+        }
 
  ```
