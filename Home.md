@@ -20,6 +20,13 @@
 * http://doc.qt.io/qt-5/qtexamplesandtutorials.html
 * http://wiki.qt.io/Category:HowTo
 * [QML Control Styles List](http://doc.qt.io/qt-5/qtquick-controls-styles-qmlmodule.html)
+* QML Coding Practices
+ * http://doc.qt.io/qt-5/best-practices.html
+ * http://doc.qt.io/qt-5/qml-codingconventions.html
+ * http://doc.qt.io/qt-5/best-practices.html
+* Testing
+ * http://doc.qt.io/qt-5/qtquick-qtquicktest.html
+ * http://doc.qt.io/qt-5/qml-qttest-testcase.html
 
 ### Video:
 * [QT Studios on Youtube] (https://www.youtube.com/user/QtStudios)
