@@ -1,4 +1,4 @@
-### Open external URL using QML
+### Open URL or Link externally (launches in a browser on the device) using QML
 
 ```
 Qt.openUrlExternally(link);
