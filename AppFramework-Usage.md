@@ -49,4 +49,20 @@ Button {
  }
 }
 ```
+## Read local html file and display it
+```
+ScrollView {
+            id: scrollView
 
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+
+            Text {
+                width: scrollView.width
+                text: app.folder.readTextFile("test.html")
+                textFormat: Text.RichText
+                wrapMode: Text.WrapAtWordBoundaryOrAnywhere
+            }
+        }
+```
+In this case the file "test.html" is at the app root level along with other files such as "appinfo.json" and "iteminfo.json"
