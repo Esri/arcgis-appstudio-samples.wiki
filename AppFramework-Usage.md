@@ -22,6 +22,10 @@ Component.onCompleted: {
         console.log("########### Start Page ###########");
         AppFramework.network.proxy.url = "http://127.0.0.1:8888";
         AppFramework.network.proxy.type = NetworkProxy.HttpProxy;
+        //If using Runtime
+        ArcGISRuntime.setupProxy("http://127.0.0.1:8888"); 
+        
+        //optional
         IdentityManager.ignoreSslErrors = true;
     }
 ```
