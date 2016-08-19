@@ -19,6 +19,7 @@ function prettyDate(val) {
 }
  ```
 2. Format Map Scale (Eg: 1:12K or 1:1.5M)
+
  ```
 function showScale(scale) {
     if (scale > 999 && scale <= 999999) {
