@@ -13,13 +13,13 @@ Can be done in two ways:
  2. Using FeatureLayer + GeodatabaseFeatureServiceLayer: More code, more options, no generalization, can be used for editing.
   ```
  FeatureLayer {
-    id: featureLayer
-    featureTable: GeodatabaseFeatureTable {
-        id: gdbTable
-        geodatabase: gdb.valid ? gdb : null
-        featureServiceLayerName: "Damage to Commercial Buildings"
-    }
- }
+            id: featureLayer
+            featureTable: gdb.valid ? gdb : null
+}
+GeodatabaseFeatureServiceTable {
+            id: gdb
+            url: "http://services.arcgis.com/6DIQcwlPy8knb6sg/ArcGIS/rest/services/SlateGunDeaths/FeatureServer/0"
+}
   ```
 
 Note: If you add these layers to map, the layer will get initialized automatically else call layer.initialize() explicitly.
