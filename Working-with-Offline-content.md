@@ -10,17 +10,17 @@
     property string dataPath: runtimePath + "/Data"
 
    //generic function to copy file(data) into a folder
-   function copyLocalData(filename) {
+   function copyLocalData(filename, path) {
         //your local bundled data location. In this case its a folder called "Data" in your app.
         var resourceFolder = AppFramework.fileFolder(app.folder.folder("Data").path);
-        AppFramework.userHomeFolder.makePath(dataPath);
-        var outputLocation = dataPath + "/" + filename
+        AppFramework.userHomeFolder.makePath(path);
+        var outputLocation = path + "/" + filename
         resourceFolder.copyFile(filename, outputLocation);
         return outputLocation;
     }
 
 ArcGISLocalTiledLayer {
-  path: copyLocalData("myawesome.tpk")
+  path: copyLocalData("myawesome.tpk", datapPath)
 }
  ```
 
