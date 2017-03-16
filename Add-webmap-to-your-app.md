@@ -39,3 +39,26 @@ _Remember: WebMap extends Map. So all the properties and signals and event handl
 
 -Signals
  - onWebmapError(message) 
+
+***
+
+## How to view webmap popup
+Now that you have added webmap to your app, the nxt thing you might want to do is to show popup that webmap might have configured. These popups can be rich and not only contain title and text but also images and charts. You will recognize this functionality implemented when you use the MapViewer template so technically you can view the source of that and implement it yourself. To help you with this task we have also exposed a few helpers.
+
+1. WebMapPopupView
+```
+        WebMapPopupView {
+            id: popupView
+
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+
+            titleVisible: true
+        }
+```
+This gives you a ready to use UI which can interpret and show popup information as defined in the popup info object. So you would populate this control with the attributes recieved when you query and the popup info model. Here is sample usage:
+
+```
+popupView.attributes = result.attributes;
+popupView.popupInfo = result.popupInfo;
+```
