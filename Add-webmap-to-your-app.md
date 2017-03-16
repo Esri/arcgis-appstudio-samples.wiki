@@ -62,3 +62,39 @@ This gives you a ready to use UI which can interpret and show popup information 
 popupView.attributes = result.attributes;
 popupView.popupInfo = result.popupInfo;
 ```
+
+This controls internally uses two other helpers included in the framework namely WebMapPopupMedia and WebMapPopupField to handle all the text based info and media (images/charts) based info.
+
+2. WebMapIdentify
+In order to get the data to show in the popup view you will have to do a query. A common scenrio might be to click on the map and use the click geoemtry to get data back and disply the results in a popup. To help you with this workflow a helper is available in the framework called WebMapIdentify. This takes a map object and when asked to identify it provides the results as a model which contains the attributes. Here is a sample usage:
+```
+    WebMapIdentify {
+        id: identify
+
+        webMap: map
+
+        model.onCountChanged: {
+            if (model.count > 0) {
+                var result = model.get(0);
+                updatePopup(result);
+            }
+        }
+    }
+```
+
+In order to invoke the identify operation you will need to call this (typically inside the map on click)
+```
+ onMouseClicked: {
+                identify.identify(mouse, 5);
+            }
+```
+
+Once you get the result you might want to see the result and use the WebmapPopupView to display the results. Here is sample showing you how:
+
+```
+ function updatePopup(result) {
+        console.log("result", JSON.stringify(result, undefined, 2));
+        popupView.attributes = result.attributes;
+        popupView.popupInfo = result.popupInfo;
+    }
+```
