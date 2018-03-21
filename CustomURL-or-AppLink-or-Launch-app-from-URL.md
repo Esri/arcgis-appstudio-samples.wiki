@@ -33,3 +33,24 @@ How to setup custom url scheme for your app with appstudio: This will help other
 | Win 32   |  **Yes**  | **Yes**          |
 | Linux    |  **Yes**  | **Yes**          |
 
+# How to get the url parameters in the App?
+
+AppStudio exposes parameters sent to the custom urlScheme conveniently in the OpenUrl signal available on the App object. Here is a snippet to help you get started:
+
+```
+App {
+...
+...
+  onOpenUrl: {
+        var urlInfo = AppFramework.urlInfo(url); //refer to AppFramework documentation for all properties
+        openParameters = urlInfo.queryParameters;
+
+        if (openParameters.hasOwnProperty("latitude")) {
+            //do something
+        }
+      
+    }
+...
+...
+}
+```
