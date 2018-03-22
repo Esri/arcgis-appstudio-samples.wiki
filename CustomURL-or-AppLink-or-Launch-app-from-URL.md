@@ -39,13 +39,11 @@ AppStudio exposes parameters sent to the custom urlScheme conveniently in the Op
 
 ```
 App {
-
-   property var openParameters
 ...
 ...
   onOpenUrl: {
         var urlInfo = AppFramework.urlInfo(url); //refer to AppFramework documentation for all properties
-        openParameters = urlInfo.queryParameters;
+        var openParameters = urlInfo.queryParameters;
 
         if (openParameters.hasOwnProperty("latitude")) {
             //do something
