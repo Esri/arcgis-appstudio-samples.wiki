@@ -39,6 +39,8 @@ AppStudio exposes parameters sent to the custom urlScheme conveniently in the Op
 
 ```
 App {
+
+   property var openParameters
 ...
 ...
   onOpenUrl: {
