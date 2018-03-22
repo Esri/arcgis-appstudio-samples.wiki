@@ -46,7 +46,7 @@ App {
         var openParameters = urlInfo.queryParameters;
 
         if (openParameters.hasOwnProperty("latitude")) {
-            //do something
+            //do something with openParameters.latitude
         }
       
     }
